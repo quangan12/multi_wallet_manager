@@ -1,0 +1,16 @@
+{
+  "name": "01-multi-wallet-manager",
+  "version": "1.0.0",
+  "description": "Read-only multi-chain wallet balance manager",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "add": "node src/index.js add",
+    "list": "node src/index.js list",
+    "balances": "node src/index.js balances"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
